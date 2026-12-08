@@ -4,20 +4,20 @@
     <InLine>
       <AdSystem>Test</AdSystem>
       <AdTitle>Test audio ad</AdTitle>
-      <Impression><https://avik07.github.io/vast-test/impression></Impression>
+      <Impression><![CDATA[https://avik07.github.io/vast-test/impression]]></Impression>
       <Creatives>
         <Creative sequence="1">
           <Linear>
             <Duration>00:00:15</Duration>
             <MediaFiles>
-              <MediaFile delivery="progressive" type="audio/mpeg" bitrate="192" width="0" height="0">https://avik07.github.io/vast-test/audio.mp3</MediaFile>
+              <MediaFile delivery="progressive" type="audio/mpeg" bitrate="192" width="0" height="0"><![CDATA[https://avik07.github.io/vast-test/audio.mp3]]></MediaFile>
             </MediaFiles>
           </Linear>
         </Creative>
         <Creative sequence="1">
           <CompanionAds>
             <Companion width="1024" height="1024">
-              <StaticResource creativeType="image/jpeg">https://avik07.github.io/vast-test/companion.jpg</StaticResource>
+              <StaticResource creativeType="image/jpeg"><![CDATA[https://avik07.github.io/vast-test/companion.jpg]]></StaticResource>
               <CompanionClickThrough><![CDATA[https://www.amazon.com]]></CompanionClickThrough>
             </Companion>
           </CompanionAds>
