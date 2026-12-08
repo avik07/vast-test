@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VAST version="3.0">
+  <Ad id="test-audio-1">
+    <InLine>
+      <AdSystem>Test</AdSystem>
+      <AdTitle>Test audio ad</AdTitle>
+      <Impression><![CDATA[https://avik07/impression]]></Impression>
+      <Creatives>
+        <Creative sequence="1">
+          <Linear>
+            <Duration>00:00:15</Duration>
+            <MediaFiles>
+              <MediaFile delivery="progressive" type="audio/mpeg" bitrate="192" width="0" height="0"><![CDATA[https://avik07/audio.mp3]]></MediaFile>
+            </MediaFiles>
+          </Linear>
+        </Creative>
+        <Creative sequence="1">
+          <CompanionAds>
+            <Companion width="1024" height="1024">
+              <StaticResource creativeType="image/jpeg"><![CDATA[https://avik07/companion.jpg]]></StaticResource>
+              <CompanionClickThrough><![CDATA[https://www.amazon.com]]></CompanionClickThrough>
+            </Companion>
+          </CompanionAds>
+        </Creative>
+      </Creatives>
+    </InLine>
+  </Ad>
+</VAST>
